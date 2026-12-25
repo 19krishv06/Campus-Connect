@@ -1,2 +1,14 @@
-# Campus-Connect
-Campus Connect is an AI-assisted campus guide that helps students find information about college facilities, services, and common campus enquiries. Built as a full-stack web application for the TBI-GEU Winter Internship 2026.
+# Campus Connect
+
+Campus Connect helps verified students find the right teacher, office or lab computer for academic and administrative work.
+
+## Tech Stack
+- Frontend: React, Tailwind CSS
+- Backend: FastAPI
+- Database: PostgreSQL
+- Authentication: Institutional email verification, JWT
+- AI: Gemini API
+- Deployment: Vercel and Render
+
+## Setup
+Coming soon
